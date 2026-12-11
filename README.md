@@ -15,6 +15,16 @@
 
 ---
 
+## Demo
+
+<p align="center">
+  <img src="docs/chat-demo.png" alt="Chat demo: official FAQ answers, follow-up question, then account balance through the SOAP tool" width="420">
+</p>
+
+<p align="center"><sub>
+Official FAQ answer (no generation) → follow-up understood (<i>"and how do I deactivate it?"</i>) → routed to the customer account → balance fetched via the SOAP tool (demo data).
+</sub></p>
+
 ## The problem
 
 Telecom customers ask the same questions again and again (*"How do I activate RANINI?"*, *"What is the USSD code for my balance?"*), mixed with personal questions that need their account (*"How much data do I have left?"*).
